@@ -1,7 +1,0 @@
-* [Globals](globals.md)
-* [Modules]()
-  * [PromisedDatabase](modules/_promiseddatabase_.md)
-  * [PromisedDatabase](classes/_promiseddatabase_.promiseddatabase.md)
-  * [index](modules/_index_.md)
-* [Classes]()
-  * [PromisedDatabase](classes/_promiseddatabase_.promiseddatabase.md)
