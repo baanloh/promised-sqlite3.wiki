@@ -1,5 +1,3 @@
-[promised-sqlite3](README.md) › [Globals](globals.md)
-
 # promised-sqlite3
 
 # promised-sqlite3

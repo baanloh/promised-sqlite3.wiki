@@ -1,5 +1,3 @@
-[promised-sqlite3](../README.md) › [Globals](../globals.md) › ["PromisedDatabase"](_promiseddatabase_.md)
-
 # Module: "PromisedDatabase"
 
 ## Index

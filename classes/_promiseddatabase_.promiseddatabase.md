@@ -1,5 +1,3 @@
-[promised-sqlite3](../README.md) › [Globals](../globals.md) › ["PromisedDatabase"](../modules/_promiseddatabase_.md) › [PromisedDatabase](_promiseddatabase_.promiseddatabase.md)
-
 # Class: PromisedDatabase
 
 ## Hierarchy
